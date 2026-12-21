@@ -1,0 +1,4 @@
+﻿  rev_shell.c
+D:\Malware Dev for ethical hackers - course\projects\19- UPCOMING\COM Hijacking\rev_shell\src\rev_shell.c(30,12): warning C4013: 'WSASocketA' undefined; assuming extern returning int
+D:\Malware Dev for ethical hackers - course\projects\19- UPCOMING\COM Hijacking\rev_shell\src\rev_shell.c(41,9): warning C4013: 'WSAConnect' undefined; assuming extern returning int
+  rev_shell.vcxproj -> D:\Malware Dev for ethical hackers - course\projects\19- UPCOMING\COM Hijacking\malicious_dll\x64\Debug\rev_shell.exe
